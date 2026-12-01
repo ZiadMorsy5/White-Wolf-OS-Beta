@@ -39,5 +39,7 @@ To run **White Wolf OS Beta** on your local machine, follow these simple steps:
 
 **1. Clone the repository:**
 ```bash
-git clone [https://github.com/ZiadMorsy5/WhiteWolf-OS.git](https://github.com/ZiadMorsy5/WhiteWolf-OS.git)
-cd WhiteWolf-OS
+git clone https://github.com/ZiadMorsy5/White-Wolf-OS-Beta.git
+cd White-Wolf-OS-Beta
+pip install eel psutil py-cpuinfo wmi
+python main.py
