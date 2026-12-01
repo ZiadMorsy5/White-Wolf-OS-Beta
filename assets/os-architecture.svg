@@ -1,0 +1,69 @@
+<svg viewBox="0 0 1100 260" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="100%" stop-color="#0A1022" />
+    </linearGradient>
+    <filter id="aGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .flow-r { stroke-dasharray: 10 140; animation: moveR 2.6s linear infinite; }
+    .flow-l { stroke-dasharray: 10 140; animation: moveL 2.6s linear infinite; }
+    @keyframes moveR { 0% { stroke-dashoffset: 150; } 100% { stroke-dashoffset: 0; } }
+    @keyframes moveL { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 150; } }
+  </style>
+
+  <rect width="1100" height="260" rx="18" fill="url(#archBg)" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <g transform="translate(45, 42)">
+    <rect width="275" height="176" rx="14" fill="#0B132B" stroke="#0EA5E9" stroke-width="1.4" />
+    <text x="137.5" y="34" text-anchor="middle" fill="#38BDF8" font-family="&#39;Consolas&#39;, monospace" font-size="13" font-weight="700">HARDWARE &amp; OS LAYER</text>
+    <line x1="20" y1="48" x2="255" y2="48" stroke="#1E293B" />
+    <text x="137.5" y="78" text-anchor="middle" fill="#E2E8F0" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="14" font-weight="600">Python 3 Backend Engine</text>
+    <text x="137.5" y="106" text-anchor="middle" fill="#94A3B8" font-family="&#39;Consolas&#39;, monospace" font-size="12">• psutil (RAM / PIDs)</text>
+    <text x="137.5" y="128" text-anchor="middle" fill="#94A3B8" font-family="&#39;Consolas&#39;, monospace" font-size="12">• py-cpuinfo &amp; wmi</text>
+    <text x="137.5" y="150" text-anchor="middle" fill="#94A3B8" font-family="&#39;Consolas&#39;, monospace" font-size="12">• OS File I/O Operations</text>
+  </g>
+
+  
+  <line x1="320" y1="115" x2="412" y2="115" stroke="#1E293B" stroke-width="2" />
+  <line class="flow-r" x1="320" y1="115" x2="412" y2="115" stroke="#38BDF8" stroke-width="3" filter="url(#aGlow)" />
+  <line x1="320" y1="145" x2="412" y2="145" stroke="#1E293B" stroke-width="2" />
+  <line class="flow-l" x1="320" y1="145" x2="412" y2="145" stroke="#34D399" stroke-width="3" filter="url(#aGlow)" />
+
+  
+  <g transform="translate(412, 42)">
+    <rect width="275" height="176" rx="14" fill="#0B132B" stroke="#818CF8" stroke-width="1.4" />
+    <text x="137.5" y="34" text-anchor="middle" fill="#A5B4FC" font-family="&#39;Consolas&#39;, monospace" font-size="13" font-weight="700">IPC &amp; BRIDGE LAYER</text>
+    <line x1="20" y1="48" x2="255" y2="48" stroke="#1E293B" />
+    <text x="137.5" y="82" text-anchor="middle" fill="#E2E8F0" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="15" font-weight="700">Eel WebSocket Bridge</text>
+    <text x="137.5" y="112" text-anchor="middle" fill="#94A3B8" font-family="&#39;Consolas&#39;, monospace" font-size="12">@eel.expose Python APIs</text>
+    <text x="137.5" y="136" text-anchor="middle" fill="#94A3B8" font-family="&#39;Consolas&#39;, monospace" font-size="12">Async JS ↔ Python Calls</text>
+    <text x="137.5" y="158" text-anchor="middle" fill="#34D399" font-family="&#39;Consolas&#39;, monospace" font-size="11.5">Zero Heavy Kernel Overhead</text>
+  </g>
+
+  
+  <line x1="687" y1="115" x2="780" y2="115" stroke="#1E293B" stroke-width="2" />
+  <line class="flow-r" x1="687" y1="115" x2="780" y2="115" stroke="#818CF8" stroke-width="3" filter="url(#aGlow)" />
+  <line x1="687" y1="145" x2="780" y2="145" stroke="#1E293B" stroke-width="2" />
+  <line class="flow-l" x1="687" y1="145" x2="780" y2="145" stroke="#38BDF8" stroke-width="3" filter="url(#aGlow)" />
+
+  
+  <g transform="translate(780, 42)">
+    <rect width="275" height="176" rx="14" fill="#0B132B" stroke="#10B981" stroke-width="1.4" />
+    <text x="137.5" y="34" text-anchor="middle" fill="#34D399" font-family="&#39;Consolas&#39;, monospace" font-size="13" font-weight="700">DESKTOP GUI LAYER</text>
+    <line x1="20" y1="48" x2="255" y2="48" stroke="#1E293B" />
+    <text x="137.5" y="78" text-anchor="middle" fill="#E2E8F0" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="14" font-weight="600">Glassmorphism Desktop UI</text>
+    <text x="137.5" y="106" text-anchor="middle" fill="#94A3B8" font-family="&#39;Consolas&#39;, monospace" font-size="12">• File Explorer &amp; Media</text>
+    <text x="137.5" y="128" text-anchor="middle" fill="#94A3B8" font-family="&#39;Consolas&#39;, monospace" font-size="12">• Live Task &amp; RAM Graphs</text>
+    <text x="137.5" y="150" text-anchor="middle" fill="#94A3B8" font-family="&#39;Consolas&#39;, monospace" font-size="12">• Win11-Style Context Menus</text>
+  </g>
+</svg>
